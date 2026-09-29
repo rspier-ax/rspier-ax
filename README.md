@@ -52,7 +52,7 @@ Technologies I have worked with across professional products, internal platforms
 
 ---
 
-### Languages and backend
+### Backend Technologies
 
 <p>
   <img height="44" width="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" />
