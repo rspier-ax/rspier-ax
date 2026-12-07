@@ -1,28 +1,16 @@
-<h1 align="center">Rodolfo Spier</h1>
+# Rodolfo Spier
 
-<p align="center">
-  <strong>Senior Software Engineer</strong><br>
-  Technical Leadership · Software Architecture · Full-Stack Engineering
-</p>
+**Senior Software Engineer** · [LinkedIn](https://www.linkedin.com/in/rodolfo-spier/)
 
-<p align="center">
-  Brazil &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rodolfo-spier/">LinkedIn</a>
-</p>
+I design and ship production software with distributed teams. I work directly with customers and internal teams to define what needs to change, lead technical decisions, and stay hands-on through implementation and release.
 
----
+## Work in production
 
-## About
+- **Carnegie Learning.** Reused an internal portal and integrated existing Java services backed by separate data stores. Support teams could prepare personalized demos in one workflow, cutting preparation time by more than half.
+- **Dell Technologies.** Automated daily financial reports with PowerShell and SQL. Built an Angular interface for the finance team to review and correct inputs, with access controls and an audit trail of changes.
 
-I build and modernize production software, from technical design through release. Since 2018, I’ve worked with distributed teams at **ADP**, **Dell Technologies**, Carnegie Learning, and Computing System Innovations.
+## Coding agents in production work
 
-I’m a hands-on engineer who leads architecture decisions, mentors other engineers, and helps teams improve existing systems without slowing down delivery.
+I introduced coding-agent workflows on active product work and ran internal workshops to help engineers adopt them. For changes that cross service boundaries, we review the plan and resolve API and data contract decisions before implementation. The pull request ties the diff and test results back to the requested behavior and records anything still to verify.
 
-## What I’ve done
-
-- **Built enterprise products.** Developed React and TypeScript applications for complex HR workflows at ADP, including Node.js integrations with Java-backed services.
-- **Simplified internal operations.** Built an Angular portal at Dell that brought work from five tools into one place. Separately, automated recurring reporting and access workflows, saving about six hours of manual work per week.
-- **Modernized systems while teams kept shipping.** Led an incremental migration from Angular 8 to 15+ without pausing feature delivery.
-- **Led technical delivery across teams.** Ran architecture reviews, mentored engineers, and helped define engineering standards adopted by two teams at Carnegie Learning.
-- **Made AI-assisted development easier to review.** Ran internal workshops and established workflows that validate generated changes with automated tests, CI checks, and human review.
-
-**Core stack:** TypeScript, React, Angular, Node.js, Java/Spring Boot, and C#/.NET.
+**Production stack** · Java / Spring Boot, C# / .NET, TypeScript, Node.js, React, Angular, and SQL.
